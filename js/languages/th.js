@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'คำ',
       'Insert Files': 'แทรกไฟล์',
       'Image file type is invalid.': 'ชนิดไฟล์รูปภาพไม่ถูกต้อง',
+      'File type is invalid.': 'ชนิดไฟล์ไม่ถูกต้อง',
       'File is too large.': 'ไฟล์มีขนาดใหญ่เกินไป',
       'Alternate Text': 'ข้อความทางเลือก',
       'Your browser does not support HTML5 vídeo.': 'เบราว์เซอร์ของคุณไม่รองรับวิดีโอ HTML5',

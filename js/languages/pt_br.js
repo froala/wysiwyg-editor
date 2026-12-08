@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -417,6 +417,7 @@
       'Thick': 'Espesso',
       'Words': 'Palavras',
       'Image file type is invalid.': 'O tipo de arquivo de imagem é inválido.',
+      'File type is invalid.': 'O tipo de arquivo é inválido.',
       'File is too large.': 'O arquivo é muito grande.',
       'Transparent': 'Transparente',
       'Big Red': 'Vermelho grande',

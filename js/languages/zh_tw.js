@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': '字數',
       'Insert Files': '插入檔案',
       'Image file type is invalid.': '圖片檔案類型無效。',
+      'File type is invalid.': '檔案類型無效。',
       'File is too large.': '檔案過大。',
       'Alternate Text': '替代文字',
       'Your browser does not support HTML5 vídeo.': '您的瀏覽器不支援 HTML5 影片。',

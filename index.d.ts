@@ -178,6 +178,7 @@ declare module "froala-editor" {
     LinkRegExEnd: string;
     LinkRegExHTTP: string;
     LinkRegExTLD: string;
+    LinkRegExTLDs: string;
     LinkRegExWWW: string;
     icon: Icon;
     accessibility: Accessibility;
@@ -1305,6 +1306,7 @@ declare module "froala-editor" {
     htmlAllowedTags: string[];
     htmlDoNotWrapTags: string[];
     htmlExecuteScripts: boolean;
+    htmlIframeSandbox: string | null;
     htmlIgnoreCSSProperties: string[];
     htmlRemoveTags: string[];
     htmlSimpleAmpersand: boolean;
@@ -2237,6 +2239,7 @@ declare module "froala-editor" {
     upload(files: any[]): object;
     showInsertPopup(): void;
     back(): void;
+    showProgressBar(): void;
     hideProgressBar(dismiss: any): void;
     [key: string]: (...args: any[]) => any;
   }
@@ -2318,11 +2321,14 @@ declare module "froala-editor" {
     isBlackberry(): boolean;
     isIOS(): boolean;
     isMac(): boolean;
+    trailingSpaceToNbsp(text: string): string;
     isTouch(): boolean;
     isWindowsPhone(): boolean;
     scrollLeft(): number;
     scrollTop(): number;
     sanitizeURL(url: string): string;
+    hasScriptScheme(url: string): boolean;
+    purifyURL(url: string): string;
     isEmail(url: any): any;
     requestAnimationFrame(): any;
     getPX(val: any): number;
@@ -2848,7 +2854,7 @@ declare module "froala-editor" {
     _init(): void;
     registerPopup: (id: any) => void;
     registerToolbar: (table: any) => void;
-    focusToolbarElement: (element: any) => void;
+    focusToolbarElement: (element: any, preventScroll?: boolean) => void;
     focusToolbar: (table: any, last: any) => boolean;
     focusContent: (content: any, backward: any) => boolean;
     focusPopup: (popup: any) => void;

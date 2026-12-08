@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -415,6 +415,7 @@
       'Thick': '두꺼움',
       'Words': '단어',
       'Image file type is invalid.': '이미지 파일 형식이 올바르지 않습니다.',
+      'File type is invalid.': '파일 형식이 올바르지 않습니다.',
       'File is too large.': '파일이 너무 큽니다.',
       'Alternate Text': '대체 텍스트',
       'Your browser does not support HTML5 vídeo.': '브라우저가 HTML5 비디오를 지원하지 않습니다.',

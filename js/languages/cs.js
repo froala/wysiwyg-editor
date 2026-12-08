@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -413,6 +413,7 @@
       'Words': 'Slova',
       'Insert Files': 'Vložit soubory',
       'Image file type is invalid.': 'Typ obrázku není platný.',
+      'File type is invalid.': 'Typ souboru není platný.',
       'File is too large.': 'Soubor je příliš velký.',
       'Alternate Text': 'Alternativní text',
       'Your browser does not support HTML5 vídeo.': 'Váš prohlížeč nepodporuje HTML5 video.',

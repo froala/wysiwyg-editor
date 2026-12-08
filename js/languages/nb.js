@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -413,6 +413,7 @@
       'Words': 'Ord',
       'Insert Files': 'Sett inn filer',
       'Image file type is invalid.': 'Ugyldig bildefiltype.',
+      'File type is invalid.': 'Ugyldig filtype.',
       'File is too large.': 'Filen er for stor.',
       'Alternate Text': 'Alternativ tekst',
       'Your browser does not support HTML5 vídeo.': 'Nettleseren din støtter ikke HTML5-video.',

@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Слова',
       'Insert Files': 'Вставити файли',
       'Image file type is invalid.': 'Неприпустимий тип файлу зображення.',
+      'File type is invalid.': 'Неприпустимий тип файлу.',
       'File is too large.': 'Файл занадто великий.',
       'Alternate Text': 'Альтернативний текст',
       'Your browser does not support HTML5 vídeo.': 'Ваш браузер не підтримує HTML5 відео.',

@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Sanat',
       'Insert Files': 'Lisää tiedostoja',
       'Image file type is invalid.': 'Kuvatiedoston tyyppi ei ole kelvollinen.',
+      'File type is invalid.': 'Tiedoston tyyppi ei ole kelvollinen.',
       'File is too large.': 'Tiedosto on liian suuri.',
       'Alternate Text': 'Vaihtoehtoinen teksti',
       'Your browser does not support HTML5 vídeo.': 'Selaimesi ei tue HTML5-videota.',

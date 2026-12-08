@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Từ',
       'Insert Files': 'Chèn tệp',
       'Image file type is invalid.': 'Loại tệp hình ảnh không hợp lệ.',
+      'File type is invalid.': 'Loại tệp không hợp lệ.',
       'File is too large.': 'Tệp quá lớn.',
       'Alternate Text': 'Văn bản thay thế',
       'Your browser does not support HTML5 vídeo.': 'Trình duyệt của bạn không hỗ trợ video HTML5.',

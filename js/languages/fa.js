@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'کلمات',
       'Insert Files': 'درج فایل‌ها',
       'Image file type is invalid.': 'نوع فایل تصویر نامعتبر است.',
+      'File type is invalid.': 'نوع فایل نامعتبر است.',
       'File is too large.': 'فایل بیش از حد بزرگ است.',
       'Alternate Text': 'متن جایگزین',
       'Your browser does not support HTML5 vídeo.': 'مرورگر شما از ویدئوی HTML5 پشتیبانی نمی‌کند.',

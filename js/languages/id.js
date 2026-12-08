@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Kata',
       'Insert Files': 'Sisipkan file',
       'Image file type is invalid.': 'Jenis file gambar tidak valid.',
+      'File type is invalid.': 'Jenis file tidak valid.',
       'File is too large.': 'File terlalu besar.',
       'Alternate Text': 'Teks alternatif',
       'Your browser does not support HTML5 vídeo.': 'Browser Anda tidak mendukung video HTML5.',

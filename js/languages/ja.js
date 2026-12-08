@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -415,6 +415,7 @@
       'Words': '単語数',
       'Insert Files': 'ファイルを挿入',
       'Image file type is invalid.': '画像ファイルの種類が無効です。',
+      'File type is invalid.': 'ファイルの種類が無効です。',
       'File is too large.': 'ファイルが大きすぎます。',
       'Alternate Text': '代替テキスト',
       'Your browser does not support HTML5 vídeo.': 'お使いのブラウザはHTML5動画をサポートしていません。',

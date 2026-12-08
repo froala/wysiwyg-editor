@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -146,6 +146,7 @@
       'Advanced Edit': 'Geavanceerd bewerken',
       'Advanced Edit (File-Robot)': 'Geavanceerd bewerken',
       'Image file type is invalid.': 'Het bestandsformaat is niet toegestaan.',
+      'File type is invalid.': 'Het bestandsformaat is niet toegestaan.',
       'File is too large.': 'Het bestand is te groot.',
       // Video
       'Insert Video': 'Video invoegen',

@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Riječi',
       'Insert Files': 'Umetni fajlove',
       'Image file type is invalid.': 'Tip slike nije ispravan.',
+      'File type is invalid.': 'Tip datoteke nije ispravan.',
       'File is too large.': 'Fajl je prevelik.',
       'Alternate Text': 'Alternativni tekst',
       'Your browser does not support HTML5 vídeo.': 'Vaš pregledač ne podržava HTML5 video.',

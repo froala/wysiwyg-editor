@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -9841,6 +9841,8 @@ div.fr-modal-body {
   provided the background color directly to the selected cell.
   */
   background-color: rgba(0, 100, 255, 0.15); }
+.fr-element table td.fr-selected-cell[style*="background"], .fr-element table th.fr-selected-cell[style*="background"] {
+  box-shadow: inset 0 0 0 9999px rgba(0, 100, 255, 0.15); }
 .fr-element table td, .fr-element table th {
   user-select: text;
   -o-user-select: text;

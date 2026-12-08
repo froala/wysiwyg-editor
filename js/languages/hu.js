@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -413,6 +413,7 @@
       'Words': 'Szavak',
       'Insert Files': 'Fájlok beszúrása',
       'Image file type is invalid.': 'A képfájl típusa érvénytelen.',
+      'File type is invalid.': 'A fájl típusa érvénytelen.',
       'File is too large.': 'A fájl túl nagy.',
       'Alternate Text': 'Alternatív szöveg',
       'Your browser does not support HTML5 vídeo.': 'A böngésző nem támogatja a HTML5 videót.',

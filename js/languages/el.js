@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Λέξεις',
       'Insert Files': 'Εισαγωγή αρχείων',
       'Image file type is invalid.': 'Μη έγκυρος τύπος αρχείου εικόνας.',
+      'File type is invalid.': 'Μη έγκυρος τύπος αρχείου.',
       'File is too large.': 'Το αρχείο είναι πολύ μεγάλο.',
       'Alternate Text': 'Εναλλακτικό κείμενο',
       'Your browser does not support HTML5 vídeo.': 'Το πρόγραμμα περιήγησης δεν υποστηρίζει βίντεο HTML5.',

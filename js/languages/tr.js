@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Kelimeler',
       'Insert Files': 'Dosya ekle',
       'Image file type is invalid.': 'Görsel dosya türü geçersiz.',
+      'File type is invalid.': 'Dosya türü geçersiz.',
       'File is too large.': 'Dosya çok büyük.',
       'Alternate Text': 'Alternatif metin',
       'Your browser does not support HTML5 vídeo.': 'Tarayıcınız HTML5 videoyu desteklemiyor.',

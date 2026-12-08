@@ -1,5 +1,5 @@
 /*!
- * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor)
+ * froala_editor v5.6.1 (https://www.froala.com/wysiwyg-editor)
  * License https://froala.com/wysiwyg-editor/terms/
  * Copyright 2014-2026 Froala Labs
  */
@@ -414,6 +414,7 @@
       'Words': 'Sõnad',
       'Insert Files': 'Lisa failid',
       'Image file type is invalid.': 'Pildifaili tüüp ei ole sobiv.',
+      'File type is invalid.': 'Faili tüüp ei ole sobiv.',
       'File is too large.': 'Fail on liiga suur.',
       'Alternate Text': 'Alternatiivtekst',
       'Your browser does not support HTML5 vídeo.': 'Sinu brauser ei toeta HTML5 videot.',
